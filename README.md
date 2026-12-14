@@ -13,7 +13,7 @@ The live hub is a Claude artifact, open to One Acre Fund staff: https://claude.a
 | `index.html` | The whole site in one file: markup, styles, icons and code |
 | `data.json` | Tools (93), use cases (81), country builds (257), the leaderboard (120 people) and the Upskilling Strategy courses (38) |
 
-These are the live hub's files as of 14 December 2026 (artifact version `1796979635-6c6e`).
+These are the live hub's files as of 14 December 2026 (artifact version `1797254770-5eec`).
 
 ## What isn't here
 
